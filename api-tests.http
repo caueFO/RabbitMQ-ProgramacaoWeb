@@ -1,0 +1,38 @@
+# Scripts de teste para a API de Champions
+
+## 1. Listar todos os campeões
+GET http://localhost:8080/api/champions
+
+## 2. Buscar campeão por ID
+GET http://localhost:8080/api/champions/1
+
+## 3. Buscar campeões por role
+GET http://localhost:8080/api/champions/role/Assassin
+
+## 4. Buscar campeões por nome
+GET http://localhost:8080/api/champions/search?name=Yasuo
+
+## 5. Criar novo campeão
+POST http://localhost:8080/api/champions
+Content-Type: application/json
+
+{
+  "name": "Ahri",
+  "role": "Mage",
+  "description": "Uma raposa mágica de nove caudas.",
+  "powerLevel": 88
+}
+
+## 6. Atualizar campeão
+PUT http://localhost:8080/api/champions/1
+Content-Type: application/json
+
+{
+  "name": "Yasuo",
+  "role": "Assassin",
+  "description": "Um espadachim ágil de Ionia que empunha o vento com maestria.",
+  "powerLevel": 90
+}
+
+## 7. Deletar campeão
+DELETE http://localhost:8080/api/champions/1
